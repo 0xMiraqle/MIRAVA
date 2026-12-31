@@ -1,0 +1,12 @@
+{
+  "name": "mirava",
+  "version": "1.0.0",
+  "description": "A pixel jelly on damped springs. WebGL, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test"
+  }
+}
