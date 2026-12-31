@@ -12,7 +12,7 @@
 
 ### [Play it at miraqle.dev/mirava](https://miraqle.dev/mirava/)
 
-<p align="center"><img src="assets/demo.webp" alt="Poking, dragging and hopping the jelly" width="640"></p>
+<p align="center"><a href="assets/demo.mp4"><img src="assets/promo.gif" alt="The live toy: hops, outfit changes and dance" width="640"></a></p>
 
 <img src="assets/logo.png" alt="The MIRAVA logo, a pink pixel jelly" width="220" align="right">
 
@@ -25,6 +25,8 @@ The toy has 15 looks, 14 prints, 13 scenes, sliders for size, bounce and wobble,
 ## What is in this repo
 
 A small open demo of the idea: the logo itself, turned into a jelly you can poke. It is a flat PNG on a WebGL grid, moved by damped springs, with no libraries.
+
+<p align="center"><img src="assets/demo.webp" alt="Poking, dragging and hopping the jelly" width="640"></p>
 
 The full toy with its wardrobe and artwork lives on the site and is not included here.
 
