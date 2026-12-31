@@ -4,7 +4,15 @@
 
 **A physics toy you can dress up.** Tap it, drag it, shake your phone. It runs in the browser, it is free, and there is nothing to install.
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-ff3d8b" alt="MIT"></a>
+  <img src="https://img.shields.io/badge/dependencies-0-111111" alt="Zero dependencies">
+  <a href="https://miraqle.dev/mirava/"><img src="https://img.shields.io/badge/live%20demo-miraqle.dev%2Fmirava-ff3d8b" alt="Live demo"></a>
+</p>
+
 ### [Play it at miraqle.dev/mirava](https://miraqle.dev/mirava/) (18+)
+
+<p align="center"><a href="assets/demo.mp4"><img src="assets/promo.gif" alt="The live toy: hops, outfit changes and dance" width="640"></a></p>
 
 <img src="assets/logo.png" alt="The MIRAVA logo, a pink pixel jelly" width="220" align="right">
 
@@ -12,13 +20,13 @@ The toy has 15 looks, 14 prints, 13 scenes, sliders for size, bounce and wobble,
 
 <p align="center"><img src="assets/editor.png" alt="The editor on the site: looks, scenes and effects" width="100%"></p>
 
+<br clear="right">
+
 ## What is in this repo
 
 A small open demo of the idea: the logo itself, turned into a jelly you can poke. It is a flat PNG on a WebGL grid, moved by damped springs, with no libraries.
 
-<br clear="right">
-
-<p align="center"><img src="assets/dcae71db22e3007e747d64a0ed8971898c43434e1d602c26ac3c6f7acacf9140.mp4" alt="Poking, dragging and hopping the jelly" width="640"></p>
+<p align="center"><img src="assets/demo.webp" alt="Poking, dragging and hopping the jelly" width="640"></p>
 
 The full toy with its wardrobe and artwork lives on the site and is not included here.
 
@@ -28,11 +36,18 @@ cd MIRAVA
 python3 -m http.server 8080
 ```
 
-Open http://localhost:8080. There is no build step.
+Open http://localhost:8080. There is no build step. `npm start` serves the same page.
 
-- Tap the jelly to poke it, drag it and let go, or tap outside it to make it hop.
-- Run `jelly.hop(1500)` in the console for too much.
-- Shaking works on phones when the page is served over https.
+### Controls
+
+| Input | What it does |
+| --- | --- |
+| Tap the jelly | Poke it |
+| Drag the jelly and let go | Pull it, then it springs back |
+| Tap outside the jelly, or **Hop** | Make it hop |
+| Firmness and wobble | Change how stiff and how loose the springs are |
+| Shake your phone | Shake the jelly, when the page is served over https |
+| `jelly.hop(1500)` in the console | Too much |
 
 ## How it works
 
